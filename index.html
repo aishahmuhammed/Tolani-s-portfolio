@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MuhammedRaji Aishat Tolani | Professional Portfolio</title>
+
+<meta name="description" content="Professional portfolio of MuhammedRaji Aishat Tolani, a Health Education student, aspiring health promotion and environmental health professional, and community development advocate.">
+
+<meta name="author" content="MuhammedRaji Aishat Tolani">
+<meta name="theme-color" content="#F8F1E7">
+<meta name="robots" content="index, follow">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%237A4635'/%3E%3Ctext x='50' y='67' font-size='55' text-anchor='middle' fill='white' font-family='Arial'%3ET%3C/text%3E%3C/svg%3E">
+
+<style>
+
+:root {
+    --cream: #F8F1E7;
+    --beige: #EDE0D3;
+    --brown: #7A4635;
+    --terracotta: #B86F52;
+    --dark: #3F3438;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background: var(--cream);
+    padding: 14px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.welcome {
+    color: var(--brown);
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.35;
+}
+
+/* DROPDOWN MENU */
+
+.menu-wrap {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.menu-btn {
+    background: var(--brown);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    background: var(--terracotta);
+}
+
+.menu-btn .arrow {
+    display: inline-block;
+    margin-left: 4px;
+    transition: 0.3s;
+}
+
+.menu-btn.active .arrow {
+    transform: rotate(180deg);
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 12px);
+    min-width: 210px;
+    max-height: 70vh;
+    overflow-y: auto;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 10px 30px rgba(63,52,56,0.18);
+}
+
+.dropdown.open {
+    display: block;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    transition: 0.2s;
+}
+
+.dropdown a:hover {
+    background: var(--beige);
+    color: var(--brown);
+}
+
+.hero {
+    min-height: 570px;
+    padding: 65px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    text-align: center;
+}
+
+.hero-image {
+    width: 100%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 290px;
+    height: 360px;
+    max-width: 85%;
+    object-fit: cover;
+    border-radius: 150px 150px 20px 20px;
+    border: 8px solid var(--beige);
+    box-shadow: 0 12px 30px rgba(63,52,56,0.12);
+}
+
+.hero-text {
+    width: 100%;
+    max-width: 750px;
+}
+
+.hero h1 {
+    color: var(--brown);
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--brown);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    margin: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--terracotta);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--brown);
+    border: 1.5px solid var(--brown);
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+section {
+    padding: 75px 8%;
+    scroll-margin-top: 100px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--terracotta);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    color: var(--brown);
+    font-size: 32px;
+    margin-top: 5px;
+}
+
+.section-heading p {
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+.about,
+.education,
+.journey,
+.experience,
+.skills,
+.values {
+    background: var(--beige);
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: var(--white);
+    padding: 27px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--brown);
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.card p,
+.card li {
+    font-size: 14px;
+}
+
+.card ul {
+    padding-left: 18px;
+}
+
+.education-box {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    border-left: 5px solid var(--terracotta);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.education-box h3 {
+    color: var(--brown);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.education-box p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.education-date {
+    color: var(--terracotta);
+    font-weight: bold;
+}
+
+.journey-intro {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 35px;
+}
+
+.journey-intro p {
+    margin-bottom: 12px;
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+}
+
+.timeline-item {
+    background: white;
+    border-left: 4px solid var(--terracotta);
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 0 10px 10px 0;
+}
+
+.timeline-item h3 {
+    color: var(--brown);
+    font-size: 18px;
+}
+
+.timeline-item .date {
+    color: var(--terracotta);
+    font-size: 13px;
+    font-weight: bold;
+    margin: 5px 0 10px;
+}
+
+.timeline-item p {
+    font-size: 14px;
+}
+
+.project-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 28px;
+    border-top: 4px solid var(--terracotta);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.project-card h3 {
+    color: var(--brown);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.skill {
+    background: white;
+    color: var(--brown);
+    padding: 11px 19px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.beyond-titles {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.beyond-titles p {
+    margin-bottom: 15px;
+}
+
+/* CERTIFICATE GALLERY */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.certificate-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(63,52,56,0.12);
+}
+
+.certificate-preview {
+    height: 210px;
+    background: linear-gradient(135deg, #EDE0D3, #F8F1E7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.certificate-preview a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.certificate-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+    display: block;
+}
+
+.certificate-info {
+    padding: 22px;
+}
+
+.certificate-type {
+    color: var(--terracotta);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.certificate-info h3 {
+    color: var(--brown);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.certificate-info p {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.certificate-note {
+    text-align: center;
+    max-width: 700px;
+    margin: 30px auto 0;
+    font-size: 13px;
+    color: var(--dark);
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    background: var(--white);
+}
+
+.gallery-group-title {
+    color: var(--brown);
+    font-size: 20px;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.gallery-item {
+    background: var(--cream);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.gallery-item figcaption {
+    padding: 14px 16px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.contact {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+}
+
+.contact .section-heading h2,
+.contact .section-heading span {
+    color: white;
+}
+
+.contact p {
+    max-width: 650px;
+    margin: 10px auto 25px;
+}
+
+.contact .btn {
+    background: white;
+    color: var(--brown);
+}
+
+.contact .btn:hover {
+    background: var(--beige);
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--terracotta);
+    color: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+a:focus-visible,
+.menu-btn:focus-visible {
+    outline: 3px solid var(--terracotta);
+    outline-offset: 4px;
+}
+
+@media(max-width: 750px) {
+    .hero {
+        text-align: center;
+        padding: 45px 7%;
+        gap: 25px;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 310px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h3 {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .education-box,
+    .beyond-titles {
+        padding: 24px;
+    }
+}
+
+@media(max-width: 400px) {
+    .welcome {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .btn {
+        font-size: 13px;
+        padding: 11px 16px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="welcome">Hello, welcome to my portfolio</div>
+
+    <div class="menu-wrap">
+
+        <button class="menu-btn" id="menuBtn"
+                aria-expanded="false" aria-controls="menuList">
+            Menu <span class="arrow" aria-hidden="true">▾</span>
+        </button>
+
+        <nav class="dropdown" id="menuList" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#journey">Journey</a>
+            <a href="#beyond">Beyond the Classroom</a>
+            <a href="#experience">Experience</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#projects">Projects</a>
+            <a href="#interests">Interests</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-image">
+        <img src="tolani.jpg"
+        alt="Portrait of MuhammedRaji Aishat Tolani">
+    </div>
+
+    <div class="hero-text">
+
+        <h1>MuhammedRaji<br>Aishat Tolani</h1>
+
+        <h3>
+            Health Education Student | Aspiring Health Promotion
+            &amp; Environmental Health Professional |
+            Community Development Advocate
+        </h3>
+
+        <p>
+            I am an emerging health professional passionate about
+            promoting healthier communities through health
+            education, environmental awareness, advocacy and
+            meaningful community engagement.
+
+            I believe that informed communities are better
+            equipped to make healthier decisions.
+        </p>
+
+        <a href="./cv.pdf"
+        download="MuhammedRaji_Aishat_Tolani_CV.pdf"
+        class="btn">
+            Download My CV ↓
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+            Get In Touch
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="section-heading">
+        <span>Get to know me</span>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            I am a final-year Health Education student at the
+            University of Ilorin, Nigeria, with a growing interest
+            in community health promotion, environmental health,
+            health equity and sustainable development.
+        </p>
+
+        <p>
+            Through volunteer activities, school health initiatives
+            and community outreaches, I have developed an appreciation
+            for the role of education and effective communication
+            in improving public health awareness.
+        </p>
+
+        <p>
+            I am particularly interested in initiatives that connect
+            health, the environment, young people and community
+            development. I also enjoy exploring how technology
+            can support communication and learning.
+        </p>
+
+        <p>
+            As I continue my academic and professional journey,
+            I am committed to learning, developing practical skills
+            and contributing meaningfully to initiatives that
+            improve individual and community well-being.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+    <div class="section-heading">
+        <span>My academic background</span>
+        <h2>Education</h2>
+    </div>
+
+    <div class="education-box">
+
+        <h3>B.Sc. (Ed.) Health Education</h3>
+
+        <p>
+            <strong>University:</strong> University of Ilorin,
+            Kwara State, Nigeria.
+        </p>
+
+        <p>
+            <strong>Department:</strong> Department of Health
+            Promotion and Environmental Health Education.
+        </p>
+
+        <p>
+            <strong>Admission Route:</strong> Direct Entry.
+        </p>
+
+        <p class="education-date">
+            2024 – Expected Graduation: 2027
+        </p>
+
+        <p>
+            Academic interests include health promotion,
+            environmental health, community health education
+            and public health awareness.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PROFESSIONAL JOURNEY -->
+
+<section class="journey" id="journey">
+
+    <div class="section-heading">
+        <span>Growth and development</span>
+        <h2>My Professional Journey</h2>
+    </div>
+
+    <div class="journey-intro">
+
+        <p>
+            My journey is one of continuous learning,
+            exploration and purposeful growth.
+        </p>
+
+        <p>
+            From academic learning to community engagement,
+            volunteering and developing digital skills,
+            I am gradually building the knowledge and
+            experience needed to contribute to the
+            health and development sector.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Student</h3>
+            <p>
+                Building a foundation in Health Education
+                through academic learning, research,
+                teaching practice and practical exposure.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Advocate</h3>
+            <p>
+                Participating in health awareness,
+                environmental sensitisation and community
+                engagement activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Emerging Professional</h3>
+            <p>
+                Developing leadership, communication,
+                research and digital competencies while
+                exploring opportunities for professional growth.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BEYOND THE CLASSROOM -->
+
+<section id="beyond">
+
+    <div class="section-heading">
+
+        <span>My interests and values</span>
+        <h2>Beyond the Classroom</h2>
+
+        <p>
+            Areas I care about and hope to contribute to
+            through learning, advocacy and community engagement.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Community Health</h3>
+            <p>
+                Promoting health awareness, preventive practices
+                and informed decision-making within communities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Environmental Advocacy</h3>
+            <p>
+                Interested in climate and environmental health,
+                sustainability and building awareness of
+                environmental risks.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Health Equity</h3>
+            <p>
+                Passionate about improving access to understandable
+                health information and supporting inclusive
+                community health initiatives.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Youth Development</h3>
+            <p>
+                Interested in youth participation, volunteering,
+                leadership development and meaningful social impact.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience" id="experience">
+
+    <div class="section-heading">
+        <span>My practical exposure</span>
+        <h2>Experience &amp; Engagement</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <h3>Volunteer Coordinator (Probationary)</h3>
+
+            <p class="date">
+                Youth Climate Movement (YCM), Kwara State |
+                December 2026 – Present
+            </p>
+
+            <p>
+                Selected for the Kwara State Volunteer Coordinator
+                role and completed online onboarding. Currently
+                undergoing the probationary period.
+            </p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>General Volunteer</h3>
+
+            <p class="date">
+                Reclaim Health Foundation / Hope Alliance Initiative |
+                2025–2026
+            </p>
+
+            <p>
+                Participated in school health tours, grassroots
+                outreaches and health sensitisation activities,
+                including awareness on El Niño and heat safety.
+            </p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>Community Health Outreach Participant</h3>
+
+            <p class="date">
+                Community and Class-Led Health Initiatives
+            </p>
+
+            <p>
+                Participated in menstrual health education at a
+                correctional facility and other health awareness
+                outreaches organised through the class.
+            </p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>Teaching Practice – Biology, SS1</h3>
+
+            <p class="date">
+                University Teaching Practice Programme
+            </p>
+
+            <p>
+                Gained practical teaching experience through
+                lesson preparation, classroom instruction and
+                engagement with secondary school students.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATES & ACHIEVEMENTS -->
+
+<section id="certificates">
+
+    <div class="section-heading">
+
+        <span>Learning and recognition</span>
+
+        <h2>Certificates &amp; Professional Development</h2>
+
+        <p>
+            Every learning experience contributes to my growth.
+            These certificates represent some of the trainings,
+            volunteer engagements and professional activities
+            that have shaped my journey.
+        </p>
+
+    </div>
+
+    <div class="certificate-grid">
+
+        <!-- 1. VoiceVigil AMR -->
+        <div class="certificate-card">
+
+            <div class="certificate-preview">
+                <a href="voicecertificate.jpg" target="_blank" rel="noopener noreferrer"
+                   aria-label="View Antimicrobial Resistance Awareness certificate in full size">
+                    <img src="voicecertificate.jpg"
+                         alt="Certificate of Appreciation for Antimicrobial Resistance Awareness from VoiceVigil Project"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="certificate-info">
+
+                <p class="certificate-type">Certificate of Appreciation</p>
+
+                <h3>Antimicrobial Resistance Awareness</h3>
+
+                <p><strong>Organisation:</strong> VoiceVigil Project</p>
+
+                <p><strong>Date:</strong> June 2026</p>
+
+                <p>
+                    Recognition for contribution to
+                    antimicrobial resistance awareness activities.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- 2. Reclaim Health Foundation -->
+        <div class="certificate-card">
+
+            <div class="certificate-preview">
+                <a href="rhfcertificate.jpg" target="_blank" rel="noopener noreferrer"
+                   aria-label="View One-Year Volunteerism certificate in full size">
+                    <img src="rhfcertificate.jpg"
+                         alt="Certificate of Excellence for one year of volunteerism from Reclaim Health Foundation and Hope Alliance Initiative"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="certificate-info">
+
+                <p class="certificate-type">Certificate of Excellence</p>
+
+                <h3>One-Year Volunteerism</h3>
+
+                <p>
+                    <strong>Organisation:</strong>
+                    Reclaim Health Foundation / Hope Alliance Initiative
+                </p>
+
+                <p><strong>Period:</strong> 2025–2026</p>
+
+                <p>
+                    Recognition of volunteer service and
+                    participation in community health activities.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- 3. Solid Waste Management -->
+        <div class="certificate-card">
+
+            <div class="certificate-preview">
+                <a href="wastecertificate.png" target="_blank" rel="noopener noreferrer"
+                   aria-label="View Solid Waste Management Intervention certificate in full size">
+                    <img src="wastecertificate.png"
+                         alt="Certificate of Participation for the Solid Waste Management Intervention at the University of Ilorin"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="certificate-info">
+
+                <p class="certificate-type">Certificate of Participation</p>
+
+                <h3>Solid Waste Management Intervention</h3>
+
+                <p>
+                    <strong>Organisation:</strong> University of Ilorin
+                </p>
+
+                <p>
+                    <strong>Period:</strong>
+                    December 2025 – January 2026
+                </p>
+
+                <p>
+                    Participation in a Health Education
+                    intervention on knowledge, attitudes and
+                    practices of solid waste management among
+                    undergraduates.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- 4. Climate Change Competition -->
+        <div class="certificate-card">
+
+            <div class="certificate-preview">
+                <a href="unilorincertificate.png" target="_blank" rel="noopener noreferrer"
+                   aria-label="View Climate Change Competition certificate in full size">
+                    <img src="unilorincertificate.png"
+                         alt="Certificate of Attendance for the Climate Change Competition and Panel Discussion by ACE Initiative for Sustainable Development"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="certificate-info">
+
+                <p class="certificate-type">Certificate of Attendance</p>
+
+                <h3>Climate Change Competition &amp; Panel Discussion</h3>
+
+                <p>
+                    <strong>Organisation:</strong>
+                    ACE Initiative for Sustainable Development
+                </p>
+
+                <p><strong>Date:</strong> November 2025</p>
+
+                <p>
+                    Participation in an inter-university climate
+                    change competition and panel discussion.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- 5. HTML & CSS -->
+        <div class="certificate-card">
+
+            <div class="certificate-preview">
+                <a href="htmlcertificate.png" target="_blank" rel="noopener noreferrer"
+                   aria-label="View HTML and CSS Training certificate in full size">
+                    <img src="htmlcertificate.png"
+                         alt="Certificate of Completion for HTML and CSS Training from codeB1oom"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="certificate-info">
+
+                <p class="certificate-type">Certificate of Completion</p>
+
+                <h3>HTML &amp; CSS Training</h3>
+
+                <p><strong>Organisation:</strong> codeB1oom</p>
+
+                <p><strong>Date:</strong> September 2026</p>
+
+                <p>
+                    Training in foundational web development
+                    skills using HTML and CSS.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="certificate-note">
+        Tap any certificate to view it in full size.
+    </p>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <div class="section-heading">
+        <span>In the field</span>
+        <h2>Moments in Action</h2>
+        <p>
+            A glimpse of my health sensitisation outreaches
+            and classroom teaching experience.
+        </p>
+    </div>
+
+    <h3 class="gallery-group-title">Health Sensitisation &amp; Outreach</h3>
+
+    <div class="gallery-grid">
+
+        <figure class="gallery-item">
+            <img src="voicevigil.jpg"
+                 alt="Aishat with two members of the VoiceVigil team at an outreach"
+                 loading="lazy">
+            <figcaption>With the VoiceVigil team</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="presenting.jpg"
+                 alt="Aishat presenting a health awareness poster at a school outreach"
+                 loading="lazy">
+            <figcaption>Leading a health awareness session</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="market.jpg"
+                 alt="Aishat during a health awareness outreach at a local market"
+                 loading="lazy">
+            <figcaption>Community outreach at a local market</figcaption>
+        </figure>
+
+        <!-- RABIES SESSION: remove this line and the closing line below to show it
+        <figure class="gallery-item">
+            <img src="rabies.png"
+                 alt="Aishat with a school class holding a rabies awareness poster"
+                 loading="lazy">
+            <figcaption>Rabies awareness session</figcaption>
+        </figure>
+        END OF RABIES SESSION -->
+
+    </div>
+
+    <h3 class="gallery-group-title">Classroom Teaching Practice</h3>
+
+    <div class="gallery-grid">
+
+        <figure class="gallery-item">
+            <img src="teaching.jpg"
+                 alt="Aishat teaching a Biology lesson on diffusion and osmosis"
+                 loading="lazy">
+            <figcaption>Teaching Biology: Diffusion and Osmosis</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="section-heading">
+
+        <span>Research and ideas</span>
+        <h2>Projects &amp; Research</h2>
+
+        <p>
+            Academic research and proposed initiatives connected
+            to health promotion and environmental health.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="project-card">
+
+            <h3>Heat-Safe Schools</h3>
+
+            <p>
+                <strong>
+                    Building Heat-Health Preparedness Among
+                    Secondary School Students.
+                </strong>
+            </p>
+
+            <p>
+                A proposed three-month pilot project for two
+                secondary schools in Ilorin, Kwara State, focused
+                on improving students' and teachers' awareness
+                and preparedness for heat-related health risks.
+            </p>
+
+            <p>
+                <strong>Programme:</strong> HEAL Fellowship 2026,
+                Stage 2 Project Challenge – Climate and
+                Environmental Health Track.
+            </p>
+
+            <p>
+                <strong>Status:</strong> Proposed project.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Final-Year Research Project</h3>
+
+            <p>
+                <strong>
+                    Assessment of Health Risks Associated with
+                    Household Cooking Practices among Residents
+                    in Irepodun Local Government Area, Kwara State.
+                </strong>
+            </p>
+
+            <p>
+                An academic research project exploring household
+                cooking practices and their associated health risks.
+            </p>
+
+            <p>
+                <strong>Institution:</strong> University of Ilorin.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROFESSIONAL INTERESTS -->
+
+<section class="skills" id="interests">
+
+    <div class="section-heading">
+
+        <span>What inspires my work</span>
+        <h2>Professional Interests</h2>
+
+    </div>
+
+    <div class="skill-list">
+
+        <span class="skill">Community Health</span>
+        <span class="skill">Environmental Health</span>
+        <span class="skill">Climate &amp; Health</span>
+        <span class="skill">Health Promotion</span>
+        <span class="skill">Health Equity</span>
+        <span class="skill">Maternal &amp; Child Health</span>
+        <span class="skill">Mental Health Awareness</span>
+        <span class="skill">Digital Health</span>
+        <span class="skill">Sustainable Development</span>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="section-heading">
+
+        <span>What I bring</span>
+        <h2>Skills &amp; Competencies</h2>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Health &amp; Communication</h3>
+
+            <ul>
+                <li>Health communication</li>
+                <li>Public speaking</li>
+                <li>Health advocacy</li>
+                <li>Community engagement</li>
+                <li>Teaching and facilitation</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Professional Skills</h3>
+
+            <ul>
+                <li>Teamwork and collaboration</li>
+                <li>Research and information gathering</li>
+                <li>Presentation</li>
+                <li>Community sensitisation</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Digital Skills</h3>
+
+            <ul>
+                <li>Microsoft Word</li>
+                <li>Microsoft PowerPoint</li>
+                <li>Canva</li>
+                <li>HTML and CSS</li>
+                <li>Basic website development</li>
+                <li>TrebEdit</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BEYOND THE TITLES -->
+
+<section class="values" id="values">
+
+    <div class="section-heading">
+
+        <span>The person behind the portfolio</span>
+        <h2>Beyond the Titles</h2>
+
+    </div>
+
+    <div class="beyond-titles">
+
+        <p>
+            I believe growth is a continuous process.
+            Beyond academic qualifications and professional
+            experiences, I value curiosity, purposeful learning,
+            collaboration and the willingness to make a difference.
+        </p>
+
+        <p>
+            I enjoy exploring new ideas, developing practical
+            skills and connecting with people who are passionate
+            about creating positive change.
+        </p>
+
+        <p>
+            My aspiration is to build a meaningful career at the
+            intersection of health, the environment and community
+            development, contributing to solutions that make
+            healthier and more sustainable communities possible.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+
+        <span>Let's connect</span>
+        <h2>Get In Touch</h2>
+
+    </div>
+
+    <p>
+        I am open to meaningful opportunities, collaborations,
+        volunteering, fellowships and initiatives that promote
+        healthier and more sustainable communities.
+    </p>
+
+    <a href="mailto:amuhammedraji24@gmail.com" class="btn">
+        Send Me an Email
+    </a>
+
+    <a href="https://wa.me/2348143327534"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn">
+        Chat on WhatsApp
+    </a>
+
+    <a href="https://www.linkedin.com/in/aishat-muhammedraji-1aa7b43a2/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn">
+        Connect on LinkedIn
+    </a>
+
+    <br><br>
+
+    <a href="./cv.pdf"
+       download="MuhammedRaji_Aishat_Tolani_CV.pdf"
+       class="btn">
+        Download My CV ↓
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 MuhammedRaji Aishat Tolani.
+        All rights reserved.
+    </p>
+
+    <p>
+        Health Education | Community Health |
+        Environmental Advocacy
+    </p>
+
+    <p>
+        Built with purpose, passion and a commitment to impact.
+    </p>
+
+</footer>
+
+<a href="#home" class="back-top" aria-label="Back to top">
+    ↑
+</a>
+
+<!-- DROPDOWN MENU SCRIPT -->
+
+<script>
+(function () {
+    var btn = document.getElementById('menuBtn');
+    var list = document.getElementById('menuList');
+
+    function setOpen(open) {
+        list.classList.toggle('open', open);
+        btn.classList.toggle('active', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setOpen(!list.classList.contains('open'));
+    });
+
+    list.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+            setOpen(false);
+        }
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!list.contains(e.target) && e.target !== btn) {
+            setOpen(false);
+        }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+            setOpen(false);
+        }
+    });
+})();
+</script>
+
+</body>
+</html>
